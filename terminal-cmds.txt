@@ -3,4 +3,4 @@
 2. cd- chang3s directory from one directory to another e.g cd Documents, changes directory to Documents
 3. touch- creates an empty file e.g touch scan.txt, creates a file called scan.txt
 4. ls- lists contents in a directory e.g ls Documents, lists contents that are in the Documents directory
-5. cp- copies files or directories e.g cp Scan, copies the Directory Scan
+5. cp- copies files or directories e.g cp Scan, copies the directory Scan
